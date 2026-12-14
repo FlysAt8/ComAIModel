@@ -1,0 +1,37 @@
+{
+  "name": "comaimodel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FlysAt8/ComAIModel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FlysAt8/ComAIModel/issues"
+  },
+  "homepage": "https://github.com/FlysAt8/ComAIModel#readme",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@langchain/classic": "^1.0.66",
+    "@langchain/core": "^1.5.4",
+    "@langchain/deepseek": "^1.1.30",
+    "@langchain/google-genai": "^2.3.9",
+    "@langchain/textsplitters": "^1.0.2",
+    "dotenv": "^18.0.10",
+    "langchain-gigachat": "^0.0.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
